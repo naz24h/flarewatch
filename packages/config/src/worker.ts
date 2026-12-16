@@ -6,7 +6,7 @@ export const workerConfig: WorkerConfig = {
    * working status page without any secrets. Replace with your own services
    * before relying on FlareWatch for real monitoring.
    */
-monitors: [
+  monitors: [
     // HTTP Monitors
     {
       id: 'amd_dedi',
@@ -64,30 +64,30 @@ monitors: [
     },
 
     // PING Monitors
-    {
-      id: 'ping_amd_dedi',
-      name: 'PING AMD Dedi',
-      method: 'PING',
-      target: '144.79.132.140',
-      timeout: 10000,
-      link: false,
-    },
-    {
-      id: 'ping_grhost',
-      name: 'PING grhost.pragmachain.com',
-      method: 'PING',
-      target: 'grhost.pragmachain.com',
-      timeout: 10000,
-      link: false,
-    },
-    {
-      id: 'ping_rs_online',
-      name: 'PING RS Online 138.252.125.4',
-      method: 'PING',
-      target: '138.252.125.4',
-      timeout: 10000,
-      link: false,
-    },
+    // {
+    //   id: 'ping_amd_dedi',
+    //   name: 'PING AMD Dedi',
+    //   method: 'PING',
+    //   target: '144.79.132.140',
+    //   timeout: 10000,
+    //   link: false,
+    // },
+    // {
+    //   id: 'ping_grhost',
+    //   name: 'PING grhost.pragmachain.com',
+    //   method: 'PING',
+    //   target: 'grhost.pragmachain.com',
+    //   timeout: 10000,
+    //   link: false,
+    // },
+    // {
+    //   id: 'ping_rs_online',
+    //   name: 'PING RS Online 138.252.125.4',
+    //   method: 'PING',
+    //   target: '138.252.125.4',
+    //   timeout: 10000,
+    //   link: false,
+    // },
 
     // Additional HTTP Monitor
     {
