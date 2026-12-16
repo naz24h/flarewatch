@@ -77,7 +77,7 @@ export const workerConfig: WorkerConfig = {
       id: 'ping_amd_dedi',
       name: 'PING AMD Dedi',
       method: 'TCP_PING',
-      target: '144.79.132.140',
+      target: '144.79.132.140:4082',
       timeout: 10000,
       link: false,
     },
