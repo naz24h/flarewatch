@@ -8,7 +8,7 @@ export const pageConfig: PageConfig = {
   ],
   group: {
     Websites: ['amd_dedi', 'bdhosting5', 's4_naz24h'],
-    APIs: ['demo_cloudflare_trace', 'demo_one_dns_trace'],
-    'Status Feeds': ['demo_cloudflare_status', 'demo_github_status'],
+    APIs: [],
+    'Status Feeds': [],
   },
 };
