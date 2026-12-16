@@ -55,7 +55,7 @@ export const workerConfig: WorkerConfig = {
     },
     {
       id: 's4_naz24h',
-      name: 's4.naz24h.com:2087',
+      name: 'S4 Naz24h',
       method: 'GET',
       target: 'https://s4.naz24h.com:2087',
       expectedCodes: [200],
@@ -64,7 +64,7 @@ export const workerConfig: WorkerConfig = {
     },
     {
       id: 's5_naz24h',
-      name: 's5.naz24h.com:2087',
+      name: 'S5 Naz24h',
       method: 'GET',
       target: 'https://s5.naz24h.com:2087',
       expectedCodes: [200],
