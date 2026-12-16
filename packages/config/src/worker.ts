@@ -37,7 +37,7 @@ export const workerConfig: WorkerConfig = {
     },
     {
       id: 'bdix_node3',
-      name: 'BDIX Dedi Nod3',
+      name: 'BDIX Dedi Node3',
       method: 'GET',
       target: 'https://bdixdedinode3.hosttoweb.com:4083',
       expectedCodes: [200],
