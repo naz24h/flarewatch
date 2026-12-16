@@ -7,7 +7,7 @@ export const pageConfig: PageConfig = {
     { label: 'NAZ24H', link: 'https://www.naz24h.com/' },
   ],
   group: {
-    Websites: ['amd_dedi', 'bdhosting5', 's4_naz24h'],
+    Websites: [],
     APIs: [],
     'Status Feeds': [],
   },
