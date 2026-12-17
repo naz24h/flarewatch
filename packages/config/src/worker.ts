@@ -121,7 +121,7 @@ export const workerConfig: WorkerConfig = {
       name: 'dcsbd.com',
       method: 'GET',
       target: 'https://www.dcsbd.com',
-      expectedCodes: [200],
+      expectedCodes: [200, 503],
       timeout: 10000,
       link: false,
     },
